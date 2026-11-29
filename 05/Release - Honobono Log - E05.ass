@@ -1,0 +1,53 @@
+[Script Info]
+Title: pn-SomeSubs - Honobono Log
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1280
+PlayResY: 720
+YCbCr Matrix: TV.709
+LayoutResX: 1280
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Lato Bold,48,&H00FFFFFF,&H000000FF,&H000E3644,&H9E000000,0,0,0,0,100,100,1,0,1,2.5,0.5,2,100,100,35,1
+Style: OP - Romaji,SF Cartoonist Hand Bold,45,&H00495868,&H000000FF,&H008193B0,&H00000000,0,0,0,0,100,100,1,0,1,2.5,0,8,10,10,20,1
+Style: OP - English,SF Cartoonist Hand Bold,45,&H00495868,&H000000FF,&H008193B0,&H00000000,0,0,0,0,100,100,1,0,1,2.5,0,2,10,10,20,1
+Style: OP - Romaji - Last,SF Cartoonist Hand Bold,45,&H00F0FFFF,&H000000FF,&H008193B0,&H00000000,0,0,0,0,100,100,1,0,1,2.5,0,8,10,10,20,1
+Style: OP - English - Last,SF Cartoonist Hand Bold,45,&H00F0FFFF,&H000000FF,&H008193B0,&H00000000,0,0,0,0,100,100,1,0,1,2.5,0,2,10,10,20,1
+Style: Signs,Ariel,67,&H002F352C,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:20.21,0:00:28.95,Default,,0,0,0,,{\fs35\an7\fe162\b1\fad(400,400)\bord2\blur5\shad0\4c&H000000&\4a&HFF&\fnSweetest Cat Ever}\N{\pos(20,-2)\c&HFFFF00&\4c&H8485E4&}\NSomeSub ekip arkadaşı arıyor!\N{\c&HFFFFFF&}Çevirmen:{\c&HFFFF00&} LaikTsk\N{\c&HFFFFFF&}Encode:{\c&HFFFF00&} Velnoxy\N{\c&HFFFFFF&}Redaktör:{\c&HFFFF00&} Itsu\N{\c&HFFFFFF&}Discord:{\c&HFFFF00&} discord.gg/somesub \N
+Dialogue: 9,0:00:22.21,0:00:24.94,Default,,0,0,0,,Evet, haklısın.
+Dialogue: 9,0:00:26.15,0:00:29.31,Default,,0,0,0,,Ama buna pes etmek demezdim.
+Dialogue: 9,0:00:30.04,0:00:33.92,Default,,0,0,0,,Yani, zaten içimde bir his vardı,
+Dialogue: 9,0:00:33.92,0:00:36.82,Default,,0,0,0,,ama bugün sonunda onları birlikte gördüm...
+Dialogue: 9,0:00:38.05,0:00:39.05,Default,,0,0,0,,Evet.
+Dialogue: 9,0:00:41.09,0:00:43.76,Default,,0,0,0,,Merak etme, iyiyim!
+Dialogue: 9,0:00:44.02,0:00:46.81,Default,,0,0,0,,Bunu konuşmak iyi geldi.
+Dialogue: 9,0:00:51.31,0:00:53.73,Default,,0,0,0,,Kapıyı kilitlemeyi unutmuşsun.
+Dialogue: 9,0:00:55.22,0:00:58.17,Default,,0,0,0,,Daha dikkatli olmalısın.
+Dialogue: 9,0:01:05.13,0:01:07.32,Default,,0,0,0,,Gelmeni istemedim.
+Dialogue: 9,0:01:07.32,0:01:08.14,Default,,0,0,0,,Biliyorum.
+Dialogue: 9,0:01:08.75,0:01:12.61,Default,,0,0,0,,Bunu benim için yapmak zorunda değilsin...
+Dialogue: 9,0:01:14.59,0:01:16.09,Default,,0,0,0,,Çok acımış olmalı.
+Dialogue: 9,0:01:30.25,0:01:33.25,Default,,0,0,0,,İyiyim dedim!
+Dialogue: 9,0:01:33.25,0:01:33.94,Default,,0,0,0,,Biliyorum.
+Dialogue: 9,0:01:47.79,0:01:48.47,Default,,0,0,0,,Biliyorum.
+Dialogue: 0,0:00:00.75,0:00:04.76,OP - Romaji,,0,0,0,,{\blur0.9\fad(120,200)}kazaranai mainichi no naka de
+Dialogue: 0,0:00:00.75,0:00:04.76,OP - English,,0,0,0,,{\blur0.9\fad(120,200)}Sayısız sıradan gün
+Dialogue: 0,0:00:04.76,0:00:08.72,OP - Romaji,,0,0,0,,{\blur0.9\fad(120,200)}ironna koto wo tomo ni shite kita
+Dialogue: 0,0:00:04.76,0:00:08.72,OP - English,,0,0,0,,{\blur0.9\fad(120,200)}Hepsini birlikte geçirdik
+Dialogue: 0,0:00:08.72,0:00:12.45,OP - Romaji,,0,0,0,,{\blur0.9\fad(120,200)}tonari de sugosu kimi no koto wo
+Dialogue: 0,0:00:08.72,0:00:12.45,OP - English,,0,0,0,,{\blur0.9\fad(120,200)}Yanımdaki sana her baktığımda
+Dialogue: 0,0:00:12.45,0:00:13.99,OP - Romaji,,0,0,0,,{\blur0.9\fad(120,0)}futo mite boku wa
+Dialogue: 0,0:00:12.45,0:00:13.99,OP - English,,0,0,0,,{\blur0.9\fad(120,0)}Fark ediyorum
+Dialogue: 0,0:00:14.19,0:00:15.05,OP - Romaji - Last,,0,0,0,,{\blur0.9\fad(0,200)}futo mite boku wa
+Dialogue: 0,0:00:14.19,0:00:15.05,OP - English - Last,,0,0,0,,{\blur0.9\fad(0,200)}Fark ediyorum
+Dialogue: 0,0:00:15.05,0:00:18.68,OP - Romaji - Last,,0,0,0,,{\blur0.9\fad(120,1860)}shiawase dato omou
+Dialogue: 0,0:00:15.05,0:00:18.68,OP - English - Last,,0,0,0,,{\blur0.9\fad(120,1860)}Mutlu olduğumu
+Dialogue: 0,0:00:25.44,0:00:29.31,Signs,,0,0,0,,{\fscy88.6\fscx88.6\an2\blur0.5\fnAGaramondPro-Regular\pos(640.13,442.65)\c&H212F40&\1a&H00&\t(0,700,1.5,\fsp0.7)\t(700,3300,\fsp4.7)\t(3300,3740,\fsp5.1)}Ağlamak sorun değil
+Dialogue: 0,0:01:47.79,0:01:49.99,Signs,,0,0,0,,{\fs41\blur0.5\fnCTMercuriusStd-Medium\fsp3\pos(740,360)\c&H5C7591&}Biliyorum.
