@@ -1,0 +1,192 @@
+[Script Info]
+Title: pn-SomeSubs - Honobono Log
+ScriptType: v4.00+
+WrapStyle: 0
+ScaledBorderAndShadow: Yes
+PlayResX: 1280
+PlayResY: 720
+YCbCr Matrix: TV.709
+LayoutResX: 1280
+LayoutResY: 720
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Signs,Ariel,67,&H002F352C,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:29.58,0:00:29.61,Signs,,0,0,0,,{\fscy88.6\fscx88.6\an2\blur0.5\fnAGaramondPro-Regular\pos(640.13,450)\c&H233739&\1a&H00&\t(0,700,1.5,\fsp0.7)\t(700,2800,\fsp4.5)\t(2800,3030,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.61,0:00:29.64,Signs,,0,0,0,,{\fscy88.75\fscx88.75\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,450.17)\c&H233739&\1a&H00&\t(-30,670,1.5,\fsp0.7)\t(670,2770,\fsp4.5)\t(2770,3000,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.64,0:00:29.68,Signs,,0,0,0,,{\fscy88.97\fscx88.97\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,450.42)\c&H233739&\1a&H00&\t(-60,640,1.5,\fsp0.7)\t(640,2740,\fsp4.5)\t(2740,2970,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.68,0:00:29.71,Signs,,0,0,0,,{\fscy88.99\fscx88.99\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,450.43)\c&H233739&\1a&H00&\t(-100,600,1.5,\fsp0.7)\t(600,2700,\fsp4.5)\t(2700,2930,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.71,0:00:29.74,Signs,,0,0,0,,{\fscy89.17\fscx89.17\an2\blur0.5\fnAGaramondPro-Regular\pos(640.13,450.61)\c&H233739&\1a&H00&\t(-130,570,1.5,\fsp0.7)\t(570,2670,\fsp4.5)\t(2670,2900,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.74,0:00:29.78,Signs,,0,0,0,,{\fscy89.36\fscx89.36\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,450.83)\c&H233739&\1a&H00&\t(-160,540,1.5,\fsp0.7)\t(540,2640,\fsp4.5)\t(2640,2870,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.78,0:00:29.81,Signs,,0,0,0,,{\fscy89.53\fscx89.53\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,450.94)\c&H233739&\1a&H00&\t(-200,500,1.5,\fsp0.7)\t(500,2600,\fsp4.5)\t(2600,2830,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.81,0:00:29.84,Signs,,0,0,0,,{\fscy89.72\fscx89.72\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,451.16)\c&H233739&\1a&H00&\t(-230,470,1.5,\fsp0.7)\t(470,2570,\fsp4.5)\t(2570,2800,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.84,0:00:29.88,Signs,,0,0,0,,{\fscy89.76\fscx89.76\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,451.18)\c&H233739&\1a&H00&\t(-260,440,1.5,\fsp0.7)\t(440,2540,\fsp4.5)\t(2540,2770,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.88,0:00:29.91,Signs,,0,0,0,,{\fscy89.98\fscx89.98\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,451.48)\c&H233739&\1a&H00&\t(-300,400,1.5,\fsp0.7)\t(400,2500,\fsp4.5)\t(2500,2730,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.91,0:00:29.94,Signs,,0,0,0,,{\fscy90.17\fscx90.17\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,451.56)\c&H233739&\1a&H00&\t(-330,370,1.5,\fsp0.7)\t(370,2470,\fsp4.5)\t(2470,2700,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.94,0:00:29.98,Signs,,0,0,0,,{\fscy90.38\fscx90.38\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,451.82)\c&H233739&\1a&H00&\t(-360,340,1.5,\fsp0.7)\t(340,2440,\fsp4.5)\t(2440,2670,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:29.98,0:00:30.01,Signs,,0,0,0,,{\fscy90.52\fscx90.52\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,451.97)\c&H233739&\1a&H00&\t(-400,300,1.5,\fsp0.7)\t(300,2400,\fsp4.5)\t(2400,2630,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.01,0:00:30.04,Signs,,0,0,0,,{\fscy90.62\fscx90.62\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,452.08)\c&H233739&\1a&H00&\t(-430,270,1.5,\fsp0.7)\t(270,2370,\fsp4.5)\t(2370,2600,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.04,0:00:30.08,Signs,,0,0,0,,{\fscy90.77\fscx90.77\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,452.25)\c&H233739&\1a&H00&\t(-460,240,1.5,\fsp0.7)\t(240,2340,\fsp4.5)\t(2340,2570,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.08,0:00:30.11,Signs,,0,0,0,,{\fscy90.97\fscx90.97\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,452.48)\c&H233739&\1a&H00&\t(-500,200,1.5,\fsp0.7)\t(200,2300,\fsp4.5)\t(2300,2530,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.11,0:00:30.14,Signs,,0,0,0,,{\fscy91.16\fscx91.16\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,452.63)\c&H233739&\1a&H00&\t(-530,170,1.5,\fsp0.7)\t(170,2270,\fsp4.5)\t(2270,2500,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.14,0:00:30.18,Signs,,0,0,0,,{\fscy91.33\fscx91.33\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,452.84)\c&H233739&\1a&H00&\t(-560,140,1.5,\fsp0.7)\t(140,2240,\fsp4.5)\t(2240,2470,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.18,0:00:30.21,Signs,,0,0,0,,{\fscy91.38\fscx91.38\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,452.87)\c&H233739&\1a&H00&\t(-600,100,1.5,\fsp0.7)\t(100,2200,\fsp4.5)\t(2200,2430,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.21,0:00:30.24,Signs,,0,0,0,,{\fscy91.59\fscx91.59\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,453.11)\c&H233739&\1a&H00&\t(-630,70,1.5,\fsp0.7)\t(70,2170,\fsp4.5)\t(2170,2400,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.24,0:00:30.28,Signs,,0,0,0,,{\fscy91.78\fscx91.78\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,453.3)\c&H233739&\1a&H00&\t(-660,40,1.5,\fsp0.7)\t(40,2140,\fsp4.5)\t(2140,2370,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.28,0:00:30.31,Signs,,0,0,0,,{\fscy91.95\fscx91.95\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,453.49)\c&H233739&\1a&H00&\fsp0.7\t(0,2100,\fsp4.5)\t(2100,2330,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.31,0:00:30.34,Signs,,0,0,0,,{\fscy92.2\fscx92.2\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,453.77)\c&H233739&\1a&H00&\fsp0.7\t(-30,2070,\fsp4.5)\t(2070,2300,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.34,0:00:30.38,Signs,,0,0,0,,{\fscy92.22\fscx92.22\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,453.77)\c&H233739&\1a&H00&\fsp0.7\t(-60,2040,\fsp4.5)\t(2040,2270,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.38,0:00:30.41,Signs,,0,0,0,,{\fscy92.38\fscx92.38\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,453.96)\c&H233739&\1a&H00&\fsp0.7\t(-100,2000,\fsp4.5)\t(2000,2230,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.41,0:00:30.44,Signs,,0,0,0,,{\fscy92.56\fscx92.56\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,454.13)\c&H233739&\1a&H00&\fsp0.7\t(-130,1970,\fsp4.5)\t(1970,2200,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.44,0:00:30.48,Signs,,0,0,0,,{\fscy92.74\fscx92.74\an2\blur0.5\fnAGaramondPro-Regular\pos(640.13,454.33)\c&H233739&\1a&H00&\fsp0.7\t(-160,1940,\fsp4.5)\t(1940,2170,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.48,0:00:30.51,Signs,,0,0,0,,{\fscy92.9\fscx92.9\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,454.49)\c&H233739&\1a&H00&\fsp0.7\t(-200,1900,\fsp4.5)\t(1900,2130,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.51,0:00:30.54,Signs,,0,0,0,,{\fscy93\fscx93\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,454.55)\c&H233739&\1a&H00&\fsp0.7\t(-230,1870,\fsp4.5)\t(1870,2100,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.54,0:00:30.58,Signs,,0,0,0,,{\fscy93.15\fscx93.15\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,454.75)\c&H233739&\1a&H00&\fsp0.7\t(-260,1840,\fsp4.5)\t(1840,2070,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.58,0:00:30.61,Signs,,0,0,0,,{\fscy93.35\fscx93.35\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,454.94)\c&H233739&\1a&H00&\fsp0.7\t(-300,1800,\fsp4.5)\t(1800,2030,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.61,0:00:30.64,Signs,,0,0,0,,{\fscy93.55\fscx93.55\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,455.13)\c&H233739&\1a&H00&\fsp0.7\t(-330,1770,\fsp4.5)\t(1770,2000,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.64,0:00:30.68,Signs,,0,0,0,,{\fscy93.73\fscx93.73\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,455.31)\c&H233739&\1a&H00&\fsp0.7\t(-360,1740,\fsp4.5)\t(1740,1970,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.68,0:00:30.71,Signs,,0,0,0,,{\fscy93.77\fscx93.77\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,455.36)\c&H233739&\1a&H00&\fsp0.7\t(-400,1700,\fsp4.5)\t(1700,1930,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.71,0:00:30.74,Signs,,0,0,0,,{\fscy93.96\fscx93.96\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,455.53)\c&H233739&\1a&H00&\fsp0.7\t(-430,1670,\fsp4.5)\t(1670,1900,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.74,0:00:30.78,Signs,,0,0,0,,{\fscy94.15\fscx94.15\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,455.71)\c&H233739&\1a&H00&\fsp0.7\t(-460,1640,\fsp4.5)\t(1640,1870,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.78,0:00:30.81,Signs,,0,0,0,,{\fscy94.3\fscx94.3\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,455.88)\c&H233739&\1a&H00&\fsp0.7\t(-500,1600,\fsp4.5)\t(1600,1830,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.81,0:00:30.84,Signs,,0,0,0,,{\fscy94.52\fscx94.52\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,456.11)\c&H233739&\1a&H00&\fsp0.7\t(-530,1570,\fsp4.5)\t(1570,1800,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.84,0:00:30.88,Signs,,0,0,0,,{\fscy94.55\fscx94.55\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,456.14)\c&H233739&\1a&H00&\fsp0.7\t(-560,1540,\fsp4.5)\t(1540,1770,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.88,0:00:30.91,Signs,,0,0,0,,{\fscy94.75\fscx94.75\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,456.37)\c&H233739&\1a&H00&\fsp0.7\t(-600,1500,\fsp4.5)\t(1500,1730,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.91,0:00:30.94,Signs,,0,0,0,,{\fscy94.95\fscx94.95\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,456.56)\c&H233739&\1a&H00&\fsp0.7\t(-630,1470,\fsp4.5)\t(1470,1700,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.94,0:00:30.98,Signs,,0,0,0,,{\fscy95.11\fscx95.11\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,456.72)\c&H233739&\1a&H00&\fsp0.7\t(-660,1440,\fsp4.5)\t(1440,1670,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:30.98,0:00:31.01,Signs,,0,0,0,,{\fscy95.28\fscx95.28\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,456.86)\c&H233739&\1a&H00&\fsp0.7\t(-700,1400,\fsp4.5)\t(1400,1630,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.01,0:00:31.04,Signs,,0,0,0,,{\fscy95.41\fscx95.41\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,457.03)\c&H233739&\1a&H00&\fsp0.7\t(-730,1370,\fsp4.5)\t(1370,1600,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.04,0:00:31.08,Signs,,0,0,0,,{\fscy95.57\fscx95.57\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,457.22)\c&H233739&\1a&H00&\fsp0.7\t(-760,1340,\fsp4.5)\t(1340,1570,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.08,0:00:31.11,Signs,,0,0,0,,{\fscy95.73\fscx95.73\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,457.37)\c&H233739&\1a&H00&\fsp0.7\t(-800,1300,\fsp4.5)\t(1300,1530,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.11,0:00:31.14,Signs,,0,0,0,,{\fscy95.94\fscx95.94\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,457.61)\c&H233739&\1a&H00&\fsp0.7\t(-830,1270,\fsp4.5)\t(1270,1500,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.14,0:00:31.18,Signs,,0,0,0,,{\fscy96.11\fscx96.11\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,457.74)\c&H233739&\1a&H00&\fsp0.7\t(-860,1240,\fsp4.5)\t(1240,1470,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.18,0:00:31.21,Signs,,0,0,0,,{\fscy96.12\fscx96.12\an2\blur0.5\fnAGaramondPro-Regular\pos(640.12,457.75)\c&H233739&\1a&H00&\fsp0.7\t(-900,1200,\fsp4.5)\t(1200,1430,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.21,0:00:31.24,Signs,,0,0,0,,{\fscy96.34\fscx96.34\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,458.01)\c&H233739&\1a&H00&\fsp0.7\t(-930,1170,\fsp4.5)\t(1170,1400,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.24,0:00:31.28,Signs,,0,0,0,,{\fscy96.53\fscx96.53\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,458.2)\c&H233739&\1a&H00&\fsp0.7\t(-960,1140,\fsp4.5)\t(1140,1370,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.28,0:00:31.31,Signs,,0,0,0,,{\fscy96.72\fscx96.72\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,458.41)\c&H233739&\1a&H00&\fsp0.7\t(-1000,1100,\fsp4.5)\t(1100,1330,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.31,0:00:31.34,Signs,,0,0,0,,{\fscy96.92\fscx96.92\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,458.58)\c&H233739&\1a&H00&\fsp0.7\t(-1030,1070,\fsp4.5)\t(1070,1300,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.34,0:00:31.38,Signs,,0,0,0,,{\fscy96.94\fscx96.94\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,458.61)\c&H233739&\1a&H00&\fsp0.7\t(-1060,1040,\fsp4.5)\t(1040,1270,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.38,0:00:31.41,Signs,,0,0,0,,{\fscy97.12\fscx97.12\an2\blur0.5\fnAGaramondPro-Regular\pos(640.06,458.81)\c&H233739&\1a&H00&\fsp0.7\t(-1100,1000,\fsp4.5)\t(1000,1230,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.41,0:00:31.44,Signs,,0,0,0,,{\fscy97.33\fscx97.33\an2\blur0.5\fnAGaramondPro-Regular\pos(640.06,459.05)\c&H233739&\1a&H00&\fsp0.7\t(-1130,970,\fsp4.5)\t(970,1200,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.44,0:00:31.48,Signs,,0,0,0,,{\fscy97.52\fscx97.52\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,459.21)\c&H233739&\1a&H00&\fsp0.7\t(-1160,940,\fsp4.5)\t(940,1170,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.48,0:00:31.51,Signs,,0,0,0,,{\fscy97.66\fscx97.66\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,459.38)\c&H233739&\1a&H00&\fsp0.7\t(-1200,900,\fsp4.5)\t(900,1130,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.51,0:00:31.54,Signs,,0,0,0,,{\fscy97.72\fscx97.72\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,459.43)\c&H233739&\1a&H00&\fsp0.7\t(-1230,870,\fsp4.5)\t(870,1100,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.54,0:00:31.58,Signs,,0,0,0,,{\fscy97.9\fscx97.9\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,459.59)\c&H233739&\1a&H00&\fsp0.7\t(-1260,840,\fsp4.5)\t(840,1070,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.58,0:00:31.61,Signs,,0,0,0,,{\fscy98.09\fscx98.09\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,459.77)\c&H233739&\1a&H00&\fsp0.7\t(-1300,800,\fsp4.5)\t(800,1030,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.61,0:00:31.64,Signs,,0,0,0,,{\fscy98.29\fscx98.29\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,460.02)\c&H233739&\1a&H00&\fsp0.7\t(-1330,770,\fsp4.5)\t(770,1000,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.64,0:00:31.68,Signs,,0,0,0,,{\fscy98.5\fscx98.5\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,460.28)\c&H233739&\1a&H00&\fsp0.7\t(-1360,740,\fsp4.5)\t(740,970,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.68,0:00:31.71,Signs,,0,0,0,,{\fscy98.53\fscx98.53\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,460.29)\c&H233739&\1a&H00&\fsp0.7\t(-1400,700,\fsp4.5)\t(700,930,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.71,0:00:31.74,Signs,,0,0,0,,{\fscy98.79\fscx98.79\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,460.58)\c&H233739&\1a&H00&\fsp0.7\t(-1430,670,\fsp4.5)\t(670,900,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.74,0:00:31.78,Signs,,0,0,0,,{\fscy98.91\fscx98.91\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,460.68)\c&H233739&\1a&H00&\fsp0.7\t(-1460,640,\fsp4.5)\t(640,870,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.78,0:00:31.81,Signs,,0,0,0,,{\fscy99.05\fscx99.05\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,460.8)\c&H233739&\1a&H00&\fsp0.7\t(-1500,600,\fsp4.5)\t(600,830,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.81,0:00:31.84,Signs,,0,0,0,,{\fscy99.3\fscx99.3\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,461.06)\c&H233739&\1a&H00&\fsp0.7\t(-1530,570,\fsp4.5)\t(570,800,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.84,0:00:31.88,Signs,,0,0,0,,{\fscy99.3\fscx99.3\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,461.03)\c&H233739&\1a&H00&\fsp0.7\t(-1560,540,\fsp4.5)\t(540,770,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.88,0:00:31.91,Signs,,0,0,0,,{\fscy99.47\fscx99.47\an2\blur0.5\fnAGaramondPro-Regular\pos(640.11,461.22)\c&H233739&\1a&H00&\fsp0.7\t(-1600,500,\fsp4.5)\t(500,730,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.91,0:00:31.94,Signs,,0,0,0,,{\fscy99.69\fscx99.69\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,461.47)\c&H233739&\1a&H00&\fsp0.7\t(-1630,470,\fsp4.5)\t(470,700,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.94,0:00:31.98,Signs,,0,0,0,,{\fscy99.88\fscx99.88\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,461.63)\c&H233739&\1a&H00&\fsp0.7\t(-1660,440,\fsp4.5)\t(440,670,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:31.98,0:00:32.01,Signs,,0,0,0,,{\fscy100.04\fscx100.04\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,461.8)\c&H233739&\1a&H00&\fsp0.7\t(-1700,400,\fsp4.5)\t(400,630,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.01,0:00:32.04,Signs,,0,0,0,,{\fscy100.14\fscx100.14\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,461.91)\c&H233739&\1a&H00&\fsp0.7\t(-1730,370,\fsp4.5)\t(370,600,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.04,0:00:32.08,Signs,,0,0,0,,{\fscy100.28\fscx100.28\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,462.05)\c&H233739&\1a&H00&\fsp0.7\t(-1760,340,\fsp4.5)\t(340,570,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.08,0:00:32.11,Signs,,0,0,0,,{\fscy100.49\fscx100.49\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,462.29)\c&H233739&\1a&H00&\fsp0.7\t(-1800,300,\fsp4.5)\t(300,530,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.11,0:00:32.14,Signs,,0,0,0,,{\fscy100.71\fscx100.71\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,462.57)\c&H233739&\1a&H00&\fsp0.7\t(-1830,270,\fsp4.5)\t(270,500,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.14,0:00:32.18,Signs,,0,0,0,,{\fscy100.86\fscx100.86\an2\blur0.5\fnAGaramondPro-Regular\pos(640.09,462.67)\c&H233739&\1a&H00&\fsp0.7\t(-1860,240,\fsp4.5)\t(240,470,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.18,0:00:32.21,Signs,,0,0,0,,{\fscy100.88\fscx100.88\an2\blur0.5\fnAGaramondPro-Regular\pos(640.1,462.68)\c&H233739&\1a&H00&\fsp0.7\t(-1900,200,\fsp4.5)\t(200,430,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.21,0:00:32.24,Signs,,0,0,0,,{\fscy101.12\fscx101.12\an2\blur0.5\fnAGaramondPro-Regular\pos(640.06,462.93)\c&H233739&\1a&H00&\fsp0.7\t(-1930,170,\fsp4.5)\t(170,400,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.24,0:00:32.28,Signs,,0,0,0,,{\fscy101.3\fscx101.3\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.13)\c&H233739&\1a&H00&\fsp0.7\t(-1960,140,\fsp4.5)\t(140,370,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.28,0:00:32.31,Signs,,0,0,0,,{\fscy101.49\fscx101.49\an2\blur0.5\fnAGaramondPro-Regular\pos(640.04,463.37)\c&H233739&\1a&H00&\fsp0.7\t(-2000,100,\fsp4.5)\t(100,330,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.31,0:00:32.34,Signs,,0,0,0,,{\fscy101.68\fscx101.68\an2\blur0.5\fnAGaramondPro-Regular\pos(640.06,463.51)\c&H233739&\1a&H00&\fsp0.7\t(-2030,70,\fsp4.5)\t(70,300,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.34,0:00:32.38,Signs,,0,0,0,,{\fscy101.72\fscx101.72\an2\blur0.5\fnAGaramondPro-Regular\pos(640.06,463.52)\c&H233739&\1a&H00&\fsp0.7\t(-2060,40,\fsp4.5)\t(40,270,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.38,0:00:32.41,Signs,,0,0,0,,{\fscy101.82\fscx101.82\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,463.61)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(0,230,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.41,0:00:32.44,Signs,,0,0,0,,{\fscy102.03\fscx102.03\an2\blur0.5\fnAGaramondPro-Regular\pos(640.07,463.82)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-30,200,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.44,0:00:32.48,Signs,,0,0,0,,{\fscy102.07\fscx102.07\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.87)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-60,170,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.48,0:00:32.51,Signs,,0,0,0,,{\fscy102.07\fscx102.07\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.86)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-100,130,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.51,0:00:32.55,Signs,,0,0,0,,{\fscy102.07\fscx102.07\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.85)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-130,100,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.55,0:00:32.58,Signs,,0,0,0,,{\fscy102.06\fscx102.06\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.83)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-170,60,\fsp4.62)}Kızgın?
+Dialogue: 0,0:00:32.58,0:00:32.61,Signs,,0,0,0,,{\fscy102.07\fscx102.07\an2\blur0.5\fnAGaramondPro-Regular\pos(640.08,463.85)\c&H233739&\1a&H00&\fsp0.7\fsp4.5\t(-200,30,\fsp4.62)}Kızgın?
+Dialogue: 0,0:01:47.15,0:01:47.19,Signs,,0,0,0,,{\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.15,361.13)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.19,0:01:47.22,Signs,,0,0,0,,{\fscy99.97\fscx99.97\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.12,361.14)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.22,0:01:47.25,Signs,,0,0,0,,{\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.15,361.15)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.25,0:01:47.29,Signs,,0,0,0,,{\fscy100.02\fscx100.02\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.18,361.15)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.29,0:01:47.32,Signs,,0,0,0,,{\fscy100.15\fscx100.15\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.31,361.15)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.32,0:01:47.35,Signs,,0,0,0,,{\fscy100.22\fscx100.22\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.4,361.15)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.35,0:01:47.39,Signs,,0,0,0,,{\fscy100.38\fscx100.38\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.59,361.14)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.39,0:01:47.42,Signs,,0,0,0,,{\fscy100.4\fscx100.4\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.59,361.13)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.42,0:01:47.45,Signs,,0,0,0,,{\fscy100.61\fscx100.61\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(751.83,361.11)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.45,0:01:47.49,Signs,,0,0,0,,{\fscy100.84\fscx100.84\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(752.08,361.18)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.49,0:01:47.52,Signs,,0,0,0,,{\fscy101.08\fscx101.08\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(752.36,361.12)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.52,0:01:47.55,Signs,,0,0,0,,{\fscy101.37\fscx101.37\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(752.68,361.13)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.55,0:01:47.59,Signs,,0,0,0,,{\fscy101.39\fscx101.39\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(752.7,361.19)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.59,0:01:47.62,Signs,,0,0,0,,{\fscy101.68\fscx101.68\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(753.01,361.18)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.62,0:01:47.65,Signs,,0,0,0,,{\fscy102.06\fscx102.06\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(753.43,361.1)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.65,0:01:47.69,Signs,,0,0,0,,{\fscy102.51\fscx102.51\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(753.94,361.13)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.69,0:01:47.72,Signs,,0,0,0,,{\fscy102.93\fscx102.93\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(754.4,361.1)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.72,0:01:47.75,Signs,,0,0,0,,{\fscy102.95\fscx102.95\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(754.42,361.11)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.75,0:01:47.79,Signs,,0,0,0,,{\fscy103.35\fscx103.35\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(754.87,361.08)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.79,0:01:47.82,Signs,,0,0,0,,{\fscy103.79\fscx103.79\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(755.33,361.15)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.82,0:01:47.85,Signs,,0,0,0,,{\fscy104.31\fscx104.31\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(755.92,361.09)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.85,0:01:47.89,Signs,,0,0,0,,{\fscy104.8\fscx104.8\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(756.48,361.02)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.89,0:01:47.92,Signs,,0,0,0,,{\fscy104.8\fscx104.8\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(756.48,361.01)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.92,0:01:47.95,Signs,,0,0,0,,{\fscy105.38\fscx105.38\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(757.11,361.13)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.95,0:01:47.99,Signs,,0,0,0,,{\fscy105.93\fscx105.93\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(757.69,361.11)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:47.99,0:01:48.02,Signs,,0,0,0,,{\fscy106.51\fscx106.51\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(758.35,361.06)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.02,0:01:48.05,Signs,,0,0,0,,{\fscy107.11\fscx107.11\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(759.02,361.02)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.05,0:01:48.09,Signs,,0,0,0,,{\fscy107.1\fscx107.1\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(759,361.03)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.09,0:01:48.12,Signs,,0,0,0,,{\fscy107.74\fscx107.74\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(759.69,360.99)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.12,0:01:48.15,Signs,,0,0,0,,{\fscy108.36\fscx108.36\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(760.39,361.03)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.15,0:01:48.19,Signs,,0,0,0,,{\fscy108.99\fscx108.99\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(761.07,361.06)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.19,0:01:48.22,Signs,,0,0,0,,{\fscy109.62\fscx109.62\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(761.77,361.08)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.22,0:01:48.25,Signs,,0,0,0,,{\fscy109.61\fscx109.61\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(761.75,361.09)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.25,0:01:48.29,Signs,,0,0,0,,{\fscy110.3\fscx110.3\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(762.52,361.06)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.29,0:01:48.32,Signs,,0,0,0,,{\fscy110.93\fscx110.93\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(763.24,361.08)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.32,0:01:48.35,Signs,,0,0,0,,{\fscy111.69\fscx111.69\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(764.08,361.04)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.35,0:01:48.39,Signs,,0,0,0,,{\fscy112.34\fscx112.34\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(764.8,361.03)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.39,0:01:48.42,Signs,,0,0,0,,{\fscy112.36\fscx112.36\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(764.85,361.03)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.42,0:01:48.45,Signs,,0,0,0,,{\fscy113.07\fscx113.07\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(765.6,361.01)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.45,0:01:48.49,Signs,,0,0,0,,{\fscy113.77\fscx113.77\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(766.37,361.03)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.49,0:01:48.52,Signs,,0,0,0,,{\fscy114.54\fscx114.54\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(767.22,360.98)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.52,0:01:48.55,Signs,,0,0,0,,{\fscy115.26\fscx115.26\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(767.99,361.01)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.55,0:01:48.59,Signs,,0,0,0,,{\fscy115.26\fscx115.26\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(768,361.01)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.59,0:01:48.62,Signs,,0,0,0,,{\fscy115.95\fscx115.95\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(768.76,360.98)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.62,0:01:48.65,Signs,,0,0,0,,{\fscy116.66\fscx116.66\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(769.55,360.97)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.65,0:01:48.69,Signs,,0,0,0,,{\fscy117.43\fscx117.43\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(770.38,360.98)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.69,0:01:48.72,Signs,,0,0,0,,{\fscy118.1\fscx118.1\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(771.11,360.97)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.72,0:01:48.75,Signs,,0,0,0,,{\fscy118.1\fscx118.1\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(771.11,360.96)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.75,0:01:48.79,Signs,,0,0,0,,{\fscy118.79\fscx118.79\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(771.89,360.97)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.79,0:01:48.82,Signs,,0,0,0,,{\fscy119.57\fscx119.57\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(772.75,360.98)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.82,0:01:48.85,Signs,,0,0,0,,{\fscy120.23\fscx120.23\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(773.47,360.91)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.85,0:01:48.89,Signs,,0,0,0,,{\fscy120.9\fscx120.9\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(774.21,360.93)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.89,0:01:48.92,Signs,,0,0,0,,{\fscy120.92\fscx120.92\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(774.23,360.9)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.92,0:01:48.95,Signs,,0,0,0,,{\fscy121.53\fscx121.53\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(774.91,360.93)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.95,0:01:48.99,Signs,,0,0,0,,{\fscy122.33\fscx122.33\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(775.78,360.91)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:48.99,0:01:49.02,Signs,,0,0,0,,{\fscy122.99\fscx122.99\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(776.51,360.94)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.02,0:01:49.09,Signs,,0,0,0,,{\fscy123.63\fscx123.63\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(777.19,360.89)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.09,0:01:49.12,Signs,,0,0,0,,{\fscy124.31\fscx124.31\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(777.94,360.92)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.12,0:01:49.15,Signs,,0,0,0,,{\fscy124.92\fscx124.92\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(778.6,360.88)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.15,0:01:49.19,Signs,,0,0,0,,{\fscy125.56\fscx125.56\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(779.3,360.88)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.19,0:01:49.22,Signs,,0,0,0,,{\fscy126.12\fscx126.12\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(779.93,360.9)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.22,0:01:49.25,Signs,,0,0,0,,{\fscy126.14\fscx126.14\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(779.94,360.89)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.25,0:01:49.29,Signs,,0,0,0,,{\fscy126.68\fscx126.68\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(780.56,360.91)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.29,0:01:49.32,Signs,,0,0,0,,{\fscy127.26\fscx127.26\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(781.2,360.87)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.32,0:01:49.36,Signs,,0,0,0,,{\fscy127.8\fscx127.8\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(781.78,360.83)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.36,0:01:49.39,Signs,,0,0,0,,{\fscy128.27\fscx128.27\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(782.28,360.85)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.39,0:01:49.42,Signs,,0,0,0,,{\fscy128.28\fscx128.28\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(782.29,360.84)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.42,0:01:49.46,Signs,,0,0,0,,{\fscy128.8\fscx128.8\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(782.87,360.82)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.46,0:01:49.49,Signs,,0,0,0,,{\fscy129.27\fscx129.27\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(783.37,360.81)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.49,0:01:49.52,Signs,,0,0,0,,{\fscy129.68\fscx129.68\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(783.82,360.79)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.52,0:01:49.56,Signs,,0,0,0,,{\fscy130.1\fscx130.1\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(784.28,360.81)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.56,0:01:49.59,Signs,,0,0,0,,{\fscy130.13\fscx130.13\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(784.31,360.81)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.59,0:01:49.62,Signs,,0,0,0,,{\fscy130.46\fscx130.46\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(784.67,360.8)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.62,0:01:49.66,Signs,,0,0,0,,{\fscy130.77\fscx130.77\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(785.01,360.79)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.66,0:01:49.69,Signs,,0,0,0,,{\fscy131.04\fscx131.04\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(785.32,360.79)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.69,0:01:49.72,Signs,,0,0,0,,{\fscy131.29\fscx131.29\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(785.59,360.79)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.72,0:01:49.76,Signs,,0,0,0,,{\fscy131.29\fscx131.29\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(785.61,360.76)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.76,0:01:49.79,Signs,,0,0,0,,{\fscy131.5\fscx131.5\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(785.83,360.79)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.79,0:01:49.82,Signs,,0,0,0,,{\fscy131.71\fscx131.71\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.05,360.75)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.82,0:01:49.86,Signs,,0,0,0,,{\fscy131.94\fscx131.94\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.29,360.73)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.86,0:01:49.89,Signs,,0,0,0,,{\fscy131.98\fscx131.98\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.36,360.75)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.89,0:01:49.92,Signs,,0,0,0,,{\fscy131.99\fscx131.99\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.37,360.76)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.92,0:01:49.96,Signs,,0,0,0,,{\fscy132.02\fscx132.02\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.4,360.77)\c&HFBFFFC&}Öp beni. 
+Dialogue: 0,0:01:49.96,0:01:49.99,Signs,,0,0,0,,{\fscy132.05\fscx132.05\fs41\blur0.6\fnCTMercuriusStd-Medium\fsp3\pos(786.41,360.78)\c&HFBFFFC&}Öp beni. 
